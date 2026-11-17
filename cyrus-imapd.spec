@@ -39,13 +39,15 @@
 
 Summary:	A high-performance mail store with IMAP and POP3 support
 Name:		cyrus-imapd
-Version:	3.12.4
-Release:	4
+Version:	3.12.5
+Release:	1
 License:	OSI Approved
 Group:		System/Servers
 Url:		https://cyrusimap.org/
 Source0:	https://github.com/cyrusimap/cyrus-imapd/releases/download/cyrus-imapd-%{version}/cyrus-imapd-%{version}.tar.gz
-Source1:	https://github.com/cyrusimap/cyrus-imapd/releases/download/cyrus-imapd-%{version}/cyrus-imapd-%{version}.tar.gz.sig
+# 3.12.5 has not published the .sig asset yet. 3.12.4 failed when this
+# Source was listed and the file was not in the lookaside cache.
+#Source1:	https://github.com/cyrusimap/cyrus-imapd/releases/download/cyrus-imapd-%{version}/cyrus-imapd-%{version}.tar.gz.sig
 Source2:	cyrus-procmailrc
 Source4:	cyrus-user-procmailrc.template
 Source6:	cyrus-imapd.imap-2.1.x-conf
